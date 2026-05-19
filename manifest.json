@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "BinOTP - Thuê SIM OTP | Nhận Mã Xác Minh SMS",
+  "version": "1.0.0",
+  "description": "Thuê sim OTP, nhận mã xác minh SMS từ 189+ quốc gia. Cho thuê số điện thoại ảo nhận OTP giá rẻ, nhanh chóng - binotp.com",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "BinOTP - Thuê SIM OTP nhanh chóng"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://binotp.com/*"]
+}
